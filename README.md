@@ -4,11 +4,11 @@
 
 <h1 align="center">Hi 👋, I'm Leonard</h1>
 
-<h3>Secure Software Engineer | Application Security</h3>
+<h3>Secure Software Engineer | Application Security • DevSecOps</h3>
 
-I am a Secure Software Engineer specializing in designing, building and securing applications, APIs, and modern software systems.
+I design, build, and secure modern applications, APIs, and software systems with security integrated throughout the software development lifecycle.
 
-My specialization is **Application Security**, supported by Secure SDLC, security testing, and automation, which together form the foundation of how I build and secure software.
+My work spans secure software engineering, application security, and security automation — from developing applications and APIs to identifying, validating, and remediating vulnerabilities.
 
 I build openly through software projects, security research, engineering experiments, and practical implementations across modern application ecosystems.
 
@@ -22,12 +22,11 @@ I build openly through software projects, security research, engineering experim
 
 ### 🔹 Application Security
 
-`Authentication & Authorization (JWT, OAuth2, RBAC)` • `OWASP Top 10` • `API Security` • `Threat Modeling` • `Secure Code Review`
+`OWASP Top 10` • `Authentication & Authorization (JWT, OAuth2, RBAC)` • `API Security` • `Threat Modeling` • `Secure Code Review` • `Web & API Security Testing` • `Vulnerability Validation` • `Vulnerability Remediation` • `Security Hardening`
 
+### 🔹 DevSecOps
 
-### 🔹 Security Testing & Automation
-
-`Web & API Security Testing` • `Vulnerability Validation` • `Python Security Automation`
+`Secure CI/CD` • `SAST` • `Dependency Security` • `Secret Scanning` • `Container Security` • `Security Automation`
 
 ### 🔹 Supporting Technologies
 
@@ -36,7 +35,6 @@ I build openly through software projects, security research, engineering experim
 <br>
 
 Comfortable working across Linux (Ubuntu & Kali) and Windows environments.
-
 
 <br>
 
