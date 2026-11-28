@@ -22,7 +22,7 @@ I build openly through software projects, security research, engineering experim
 
 ### 🔹 Application Security
 
-`OWASP Top 10` • `Authentication & Authorization (JWT, OAuth2, RBAC)` • `API Security` • `Threat Modeling` • `Secure Code Review` • `Web & API Security Testing` • `Vulnerability Validation` • `Vulnerability Remediation` • `Security Hardening`
+`OWASP Top 10` • `Authentication & Authorization (JWT, OAuth2, RBAC)` • `API Security` • `Threat Modeling` • `Secure Code Review` • `Web & API Security Testing` • `Vulnerability Validation & Remediation` • `Security Hardening`
 
 ### 🔹 DevSecOps
 
