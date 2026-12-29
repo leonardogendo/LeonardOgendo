@@ -2,9 +2,9 @@
 <img src="https://github.com/LeonardOgendo/LeonardOgendo/blob/main/linkedin_banner.png" alt="Banner Image" width="100%" height="180"/>
 </p>
 
-<h1 align="center">Hi 👋, I'm Leonard</h1>
-
 <h3>Secure Software Engineer | Application Security • DevSecOps</h3>
+
+I'm Leonard Ogendo.
 
 I design, build, and secure modern applications, APIs, and software systems with security integrated throughout the software development lifecycle.
 
