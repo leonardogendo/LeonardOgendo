@@ -4,7 +4,7 @@
 
 <h3>Secure Software Engineer | Application Security • DevSecOps</h3>
 
-I'm Leonard Ogendo.
+I'm **Leonard Ogendo**.
 
 I design, build, and secure modern applications, APIs, and software systems with security integrated throughout the software development lifecycle.
 
