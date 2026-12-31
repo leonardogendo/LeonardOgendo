@@ -18,7 +18,7 @@ I build openly through software projects, security research, engineering experim
 
 ### 🔹 Secure Software Engineering
 
-`Java (Spring Boot)` • `React` • `Angular` • `REST APIs` • `Secure Coding`
+`Java (Spring Boot)` • `React` • `Native Android(Kotlin)` • `REST APIs` • `Secure Coding`
 
 ### 🔹 Application Security
 
